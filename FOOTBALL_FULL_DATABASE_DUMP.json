@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2026-11-28 23:02:02",
+    "scraped_at": "2026-11-29 04:17:36",
     "auth_used": "none",
     "external_sources": [
       {
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2026-11-28 23:02:02",
+      "updatedAt": "2026-11-29 04:17:36",
       "groups": [
         {
           "group": "A組",
@@ -3593,9 +3593,9 @@
         "ok": true,
         "matches": [],
         "headlines": [
-          "富勒姆队面临重大伤病问题，奥斯卡·鲍勃将需要长时间缺阵。 东神看球",
-          "飞行利兹队在战胜考文垂后，首次在英超联赛中取得五连胜。 大伟侃球",
-          "“为未来而建设”——在与伊普斯维奇战成平局后，埃默里依然保持乐观态度 进神聊球",
+          "尼科·帕兹：由于波切蒂诺的合作关系逐渐稳固，曼联对科莫的明星球员提出了引援请求。 波总聊波",
+          "托特纳姆热刺：罗伯托·德泽尔比在热刺与对手的重要比赛中前，对安东宁·金斯基的升职进行了讲话。 锤哥营地",
+          "利兹联的防守队员再次拒绝冒险上场：他们应该把他卖掉吗？ 安胖懂个球",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
