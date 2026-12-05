@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2026-12-04 19:59:42",
+    "scraped_at": "2026-12-05 04:57:18",
     "auth_used": "none",
     "external_sources": [
       {
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2026-12-04 19:59:42",
+      "updatedAt": "2026-12-05 04:57:18",
       "groups": [
         {
           "group": "A組",
@@ -3593,9 +3593,9 @@
         "ok": true,
         "matches": [],
         "headlines": [
-          "莫德里奇及时赶回米兰训练场 正好赶上对阵帕尔马的比赛 安胖懂个球",
-          "尤文官宣！ 2比1拿下萨索洛，意大利杯晋级 卡巴尔得动手术了！ 锤哥营地",
-          "转会热门人选突然官宣续约！紫百合的求购计划直接泡汤 V先生",
+          "安古洛直接首发！ 桑德兰对阵纽卡斯尔联 预估阵型4-2-3-1 进神聊球",
+          "加里·内维尔怒喷费尔南德斯 “脑子不清醒，场上也踢得乱套” 锤哥营地",
+          "切尔西赢了水晶宫？必须拿这当跳板，冲整个12月！ 波总聊波",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
