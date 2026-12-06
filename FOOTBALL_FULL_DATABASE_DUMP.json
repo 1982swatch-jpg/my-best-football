@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2026-12-05 23:33:08",
+    "scraped_at": "2026-12-06 04:36:56",
     "auth_used": "none",
     "external_sources": [
       {
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2026-12-05 23:33:08",
+      "updatedAt": "2026-12-06 04:36:56",
       "groups": [
         {
           "group": "A組",
@@ -3593,9 +3593,9 @@
         "ok": true,
         "matches": [],
         "headlines": [
-          "科普多搅黄了索鲁普的柏林联首秀！ 汉堡补时绝杀，笑到最后。 曾哥谈球",
-          "沙尔克04降级走人后：本·曼加要去瑞士当高管啦？ 进神聊球",
-          "科隆球迷又喊起“瓦格纳下课”的口号 球队高层直接把话撂明了 波总聊波",
+          "埃弗顿开价1300万镑甩中场大将 球员闹着要走：太妃糖到底放不放人？ 波总聊波",
+          "迪亚斯、哈兰德、安德森，通通7分！ 曼城踢得没精打采，闷平布伦特福德——本场球员评分出炉！ 波总聊波",
+          "马丁·奥尼尔打包票 凯尔特人铁定留得住利兹联盯上的那块“香饽饽” 东神看球",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
