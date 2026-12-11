@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2026-12-10 11:50:20",
+    "scraped_at": "2026-12-11 04:55:03",
     "auth_used": "none",
     "external_sources": [
       {
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2026-12-10 11:50:20",
+      "updatedAt": "2026-12-11 04:55:03",
       "groups": [
         {
           "group": "A組",
@@ -3593,9 +3593,9 @@
         "ok": true,
         "matches": [],
         "headlines": [
-          "“这支球队的表现，透着股说不出的丧气”——马特乌斯开喷拜仁：根本没摆正心态 李哥看台",
-          "多特盯上阿米内·基亚赫 德甲各家也在惦记 进神聊球",
-          "裁判名单出炉！ 曼城对阵切尔西的英超焦点战 主裁判敲定萨姆·巴罗特 鬼手爱球 · 1小时前",
+          "布莱顿战平水晶宫 桑德兰、伯恩茅斯欧战输球 V先生",
+          "戴维·劳姆：曼联冬窗计划突遭重锤！莱比锡红牛临时玩出个急转弯。 锤哥营地",
+          "“他骨子里都透着足球劲儿” 德泽尔比聊威廉斯-巴尼特这波让人眼前一亮的上位 lige001",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
