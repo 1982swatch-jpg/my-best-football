@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2026-12-11 22:33:54",
+    "scraped_at": "2026-12-12 12:44:42",
     "auth_used": "none",
     "external_sources": [
       {
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2026-12-11 22:33:54",
+      "updatedAt": "2026-12-12 12:44:42",
       "groups": [
         {
           "group": "A組",
@@ -3593,9 +3593,9 @@
         "ok": true,
         "matches": [],
         "headlines": [
-          "达洛、马奎尔、蒂勒曼斯首发出战！ 曼联对阵水晶宫 预测首发4-2-3-1阵容出炉 波总聊波",
-          "科莫正谈约约书亚·齐尔克泽！曼联要价2500万欧元。 安胖懂个球",
-          "英超前瞻：伊普斯维奇镇vs纽卡斯尔联 曾哥谈球",
+          "今日足球直播场次：马拉加对阵巴萨，弗利克带队踢副班长 进神聊球",
+          "官方确认缺席！胡利安·阿尔瓦雷斯 明天铁定踢不了瓦伦西亚这场比赛 V先生",
+          "维尼这周能回来不？ 穆里尼奥对阵奥萨苏纳的全盘计划，这不就来了！ 波总聊波",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
