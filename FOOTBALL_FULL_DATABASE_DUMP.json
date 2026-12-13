@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2026-12-12 12:44:42",
+    "scraped_at": "2026-12-13 07:08:28",
     "auth_used": "none",
     "external_sources": [
       {
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2026-12-12 12:44:42",
+      "updatedAt": "2026-12-13 07:08:28",
       "groups": [
         {
           "group": "A組",
@@ -3593,9 +3593,9 @@
         "ok": true,
         "matches": [],
         "headlines": [
-          "今日足球直播场次：马拉加对阵巴萨，弗利克带队踢副班长 进神聊球",
-          "官方确认缺席！胡利安·阿尔瓦雷斯 明天铁定踢不了瓦伦西亚这场比赛 V先生",
-          "维尼这周能回来不？ 穆里尼奥对阵奥萨苏纳的全盘计划，这不就来了！ 波总聊波",
+          "前瞻看点 | 亚特兰大战热那亚：球队动态、首发阵容、赛果预判（意甲联赛12月14日开打） 李哥看台",
+          "今日足坛焦点：那不勒斯对阵AC米兰直播开启！米兰要把连胜势头焊死！ 波总聊波",
+          "今日足球直播安排： 拉齐奥对战罗马 罗马城德比 榜首大战开踢！ 东神看球",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
