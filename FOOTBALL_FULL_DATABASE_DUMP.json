@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2026-12-14 02:47:32",
+    "scraped_at": "2026-12-14 23:44:00",
     "auth_used": "none",
     "external_sources": [
       {
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2026-12-14 02:47:32",
+      "updatedAt": "2026-12-14 23:44:00",
       "groups": [
         {
           "group": "A組",
@@ -3593,6 +3593,9 @@
         "ok": true,
         "matches": [],
         "headlines": [
+          "就俩告别短句！前沙尔克大将贝尼托·拉曼，突然没下家了！ 东神看球",
+          "踢埃尔弗斯堡这场比赛 波尔钦给汉堡归队球员 定了出场时间指标 进神聊球",
+          "科隆FC官方拍板：施瓦贝这周六去美因茨的客场，铁定赶不上！ 锤哥营地",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
