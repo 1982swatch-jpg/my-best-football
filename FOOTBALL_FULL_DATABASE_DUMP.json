@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2026-12-17 11:59:49",
+    "scraped_at": "2026-12-17 17:42:38",
     "auth_used": "none",
     "external_sources": [
       {
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2026-12-17 11:59:49",
+      "updatedAt": "2026-12-17 17:42:38",
       "groups": [
         {
           "group": "A組",
@@ -3593,6 +3593,9 @@
         "ok": true,
         "matches": [],
         "headlines": [
+          "没友谊赛踢 没集训可搞 沙尔克冬训内幕大揭秘 安胖懂个球",
+          "前瞻预警：奥格斯堡对阵帕德博恩07！ 德甲12月19日开战 一手队内消息提前扒 首发阵容全梳理 赛果预判安排上！ V先生",
+          "HSV踢埃尔弗斯贝格，维耶拉要坐板凳？梅林·波尔津这就发话！ 曾哥谈球",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
