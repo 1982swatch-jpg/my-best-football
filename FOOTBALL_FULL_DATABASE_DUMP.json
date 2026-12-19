@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2026-12-19 11:09:29",
+    "scraped_at": "2026-12-19 16:10:11",
     "auth_used": "none",
     "external_sources": [
       {
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2026-12-19 11:09:29",
+      "updatedAt": "2026-12-19 16:10:11",
       "groups": [
         {
           "group": "A組",
@@ -3593,9 +3593,6 @@
         "ok": true,
         "matches": [],
         "headlines": [
-          "今日足球看点：沙尔克对决门兴！电视能看，DAZN平台也能全程播直播！ 曾哥谈球",
-          "“太少见了”！穆斯利怒吹门兴小将莫亚 东神看球",
-          "实锤！汉堡体育俱乐部官宣：体育主管留任，合同续约啦！ 波总聊波",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
