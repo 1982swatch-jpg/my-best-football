@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2026-12-20 16:27:01",
+    "scraped_at": "2026-12-20 20:51:42",
     "auth_used": "none",
     "external_sources": [
       {
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2026-12-20 16:27:01",
+      "updatedAt": "2026-12-20 20:51:42",
       "groups": [
         {
           "group": "A組",
@@ -3593,9 +3593,6 @@
         "ok": true,
         "matches": [],
         "headlines": [
-          "水晶宫明牌了！ 马特塔、萨尔，概不出售 lige001",
-          "南安普顿想挖下下一个塞勒·拉林 这笔引援明摆着必须搞定 lige001",
-          "丹·恩多耶的进球，为啥在森林对阵埃弗顿的比赛里被吹无效？ 明明他根本没越位啊！ V先生",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
