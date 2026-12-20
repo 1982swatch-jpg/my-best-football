@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2026-12-20 11:18:05",
+    "scraped_at": "2026-12-20 16:27:01",
     "auth_used": "none",
     "external_sources": [
       {
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2026-12-20 11:18:05",
+      "updatedAt": "2026-12-20 16:27:01",
       "groups": [
         {
           "group": "A組",
@@ -3593,9 +3593,9 @@
         "ok": true,
         "matches": [],
         "headlines": [
-          "沙尔克对阵门兴的首发名单出炉！克莱因丁斯特将连续先发，西拉顶在锋线最前面 进神聊球",
-          "沙尔克旧将要转会啦！ 尤文图斯打算卖麦肯尼，下家是曼联？ 曾哥谈球",
-          "卡耶坦·伦茨：德甲多队问价租他 霍芬海姆想留人 V先生",
+          "水晶宫明牌了！ 马特塔、萨尔，概不出售 lige001",
+          "南安普顿想挖下下一个塞勒·拉林 这笔引援明摆着必须搞定 lige001",
+          "丹·恩多耶的进球，为啥在森林对阵埃弗顿的比赛里被吹无效？ 明明他根本没越位啊！ V先生",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
