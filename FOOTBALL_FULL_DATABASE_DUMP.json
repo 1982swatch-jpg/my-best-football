@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2026-12-21 13:42:10",
+    "scraped_at": "2026-12-21 23:52:39",
     "auth_used": "none",
     "external_sources": [
       {
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2026-12-21 13:42:10",
+      "updatedAt": "2026-12-21 23:52:39",
       "groups": [
         {
           "group": "A組",
@@ -3593,9 +3593,9 @@
         "ok": true,
         "matches": [],
         "headlines": [
-          "佛罗伦萨队新动向！ 老板 Commisso 冬窗准备砸钱啦！ 转会预算大曝光！ V先生",
-          "多家报纸点名啦！ 米兰寻吉拉替身 三大头号目标出炉！ V先生",
-          "卡利亚里出了迪保罗这档子岔子？ 他在阿韦利诺已经坐穿冷板凳 斯佩齐亚瞅准一月转会窗要薅人 V先生",
+          "截至1月5日的引援动作，外加哲科蓝图：沙尔克直接踩油门加速 波总聊波",
+          "波尔钦的助理来救场啦！ 法韦是怎么把汉堡体育俱乐部摇活的 安胖懂个球",
+          "据报道 流浪者队要在五月前拍板 1400万英镑砸布阿纳尼这笔转会 安胖懂个球",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
