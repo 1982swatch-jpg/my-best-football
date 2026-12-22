@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2026-12-21 23:52:39",
+    "scraped_at": "2026-12-22 04:39:33",
     "auth_used": "none",
     "external_sources": [
       {
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2026-12-21 23:52:39",
+      "updatedAt": "2026-12-22 04:39:33",
       "groups": [
         {
           "group": "A組",
@@ -3593,9 +3593,9 @@
         "ok": true,
         "matches": [],
         "headlines": [
-          "截至1月5日的引援动作，外加哲科蓝图：沙尔克直接踩油门加速 波总聊波",
-          "波尔钦的助理来救场啦！ 法韦是怎么把汉堡体育俱乐部摇活的 安胖懂个球",
-          "据报道 流浪者队要在五月前拍板 1400万英镑砸布阿纳尼这笔转会 安胖懂个球",
+          "雅各布·拉姆齐。谁能想到这茬？嘿。 害，纽卡斯尔联上下，或许早该料到啊…… V先生",
+          "输给阿斯顿维拉后，阿隆索站出来力挺切尔西队员。他说大伙绝对没划水，场上拼劲一点没掺水。 安胖懂个球",
+          "前主帅发声 戴维·莫耶斯直呼太闹心 就差多米尼克·卡尔弗特-卢因没捞着 东神看球",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
