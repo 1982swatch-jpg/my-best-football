@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2026-12-22 04:39:33",
+    "scraped_at": "2026-12-22 13:04:54",
     "auth_used": "none",
     "external_sources": [
       {
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2026-12-22 04:39:33",
+      "updatedAt": "2026-12-22 13:04:54",
       "groups": [
         {
           "group": "A組",
@@ -3593,9 +3593,6 @@
         "ok": true,
         "matches": [],
         "headlines": [
-          "雅各布·拉姆齐。谁能想到这茬？嘿。 害，纽卡斯尔联上下，或许早该料到啊…… V先生",
-          "输给阿斯顿维拉后，阿隆索站出来力挺切尔西队员。他说大伙绝对没划水，场上拼劲一点没掺水。 安胖懂个球",
-          "前主帅发声 戴维·莫耶斯直呼太闹心 就差多米尼克·卡尔弗特-卢因没捞着 东神看球",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
