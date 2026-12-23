@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2026-12-23 12:50:27",
+    "scraped_at": "2026-12-23 22:21:43",
     "auth_used": "none",
     "external_sources": [
       {
@@ -19,8 +19,8 @@
       {
         "name": "7M AI模型预测",
         "url": "https://tv.7m.com.cn/big/",
-        "ok": false,
-        "error": "HTTPSConnectionPool(host='tv.7m.com.cn', port=443): Max retries exceeded with url: /big/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tv.7m.com.cn', port=443) at 0x7fc7cde"
+        "ok": true,
+        "error": ""
       },
       {
         "name": "天天盈球",
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2026-12-23 12:50:27",
+      "updatedAt": "2026-12-23 22:21:43",
       "groups": [
         {
           "group": "A組",
@@ -3581,10 +3581,10 @@
         "name": "7M AI模型预测",
         "url": "https://tv.7m.com.cn/big/",
         "kind": "ai_prediction",
-        "ok": false,
+        "ok": true,
         "matches": [],
         "headlines": [],
-        "error": "HTTPSConnectionPool(host='tv.7m.com.cn', port=443): Max retries exceeded with url: /big/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tv.7m.com.cn', port=443) at 0x7fc7cde"
+        "error": ""
       },
       {
         "name": "天天盈球",
@@ -3593,9 +3593,9 @@
         "ok": true,
         "matches": [],
         "headlines": [
-          "马竞拿下巴拉伊多斯之战！ 2026年收官战排第三 匪帅西蒙尼的合同悬而未决 锤哥营地",
-          "曼联寻锋路，又撞一堵墙。 体育总监直接放话：这笔买卖，免谈。 进神聊球",
-          "西蒙尼执教马竞，一晃15年。 大戏的幕布，正慢慢往下落。 进神聊球",
+          "有项数据摆在这。迪恩·亨德森，未必是诺丁汉森林想要的升级款门将。 锤哥营地",
+          "勒布里斯要动手调整不？ 桑德兰对阵埃弗顿 3-4-2-1 预判首发阵容 安胖懂个球",
+          "诺丁汉森林锁定新门将引援目标埃德松，人家早把对英超的心思摆到台面上了。 锤哥营地",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
