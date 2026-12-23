@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2026-12-22 22:34:48",
+    "scraped_at": "2026-12-23 03:51:35",
     "auth_used": "none",
     "external_sources": [
       {
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2026-12-22 22:34:48",
+      "updatedAt": "2026-12-23 03:51:35",
       "groups": [
         {
           "group": "A組",
@@ -3593,9 +3593,6 @@
         "ok": true,
         "matches": [],
         "headlines": [
-          "帕特里斯·埃弗拉开炮布鲁诺·费尔南德斯 劝他赶紧转投巴萨或者皇马 进神聊球",
-          "曼联重启马泰塔转会谈判！ 水晶宫锋霸本人已点头同意离队 锤哥营地",
-          "桑德兰准备出手抢这位实力边锋 对勒布里斯来说，这步走得靠谱不？ lige001",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
