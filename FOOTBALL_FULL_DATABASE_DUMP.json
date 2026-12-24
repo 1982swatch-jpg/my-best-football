@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2026-12-23 22:21:43",
+    "scraped_at": "2026-12-24 03:55:03",
     "auth_used": "none",
     "external_sources": [
       {
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2026-12-23 22:21:43",
+      "updatedAt": "2026-12-24 03:55:03",
       "groups": [
         {
           "group": "A組",
@@ -3593,9 +3593,6 @@
         "ok": true,
         "matches": [],
         "headlines": [
-          "有项数据摆在这。迪恩·亨德森，未必是诺丁汉森林想要的升级款门将。 锤哥营地",
-          "勒布里斯要动手调整不？ 桑德兰对阵埃弗顿 3-4-2-1 预判首发阵容 安胖懂个球",
-          "诺丁汉森林锁定新门将引援目标埃德松，人家早把对英超的心思摆到台面上了。 锤哥营地",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
