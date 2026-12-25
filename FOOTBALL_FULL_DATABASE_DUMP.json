@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2026-12-25 03:41:05",
+    "scraped_at": "2026-12-25 12:45:22",
     "auth_used": "none",
     "external_sources": [
       {
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2026-12-25 03:41:05",
+      "updatedAt": "2026-12-25 12:45:22",
       "groups": [
         {
           "group": "A組",
@@ -3593,6 +3593,9 @@
         "ok": true,
         "matches": [],
         "headlines": [
+          "热刺抢人抢上头了！ 这回盯上西班牙人前锋罗伯托·费尔南德斯。 切尔西也横插一脚。 两边直接开启转会拉扯大战。 李哥看台",
+          "罗马又打卢克曼的主意了！ 已经跟这家英超豪门牵上线啦。 锤哥营地",
+          "阿森纳琢磨着 来年一月冬窗 要对皇马超级巨星 维尼修斯·儒尼奥尔 搞一波新的求购操作 安胖懂个球",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
