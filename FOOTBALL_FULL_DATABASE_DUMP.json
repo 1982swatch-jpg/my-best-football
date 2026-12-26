@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2026-12-25 22:15:39",
+    "scraped_at": "2026-12-26 03:39:00",
     "auth_used": "none",
     "external_sources": [
       {
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2026-12-25 22:15:39",
+      "updatedAt": "2026-12-26 03:39:00",
       "groups": [
         {
           "group": "A組",
@@ -3593,9 +3593,6 @@
         "ok": true,
         "matches": [],
         "headlines": [
-          "卡洛斯·巴尔韦巴快复出了。 马上就能代表曼联登场。 波切蒂诺盼星星盼月亮， 就等他归队。 安胖懂个球",
-          "斯托克城的三人转会候选清单，头名就得是阿尼斯·穆罕默蒂。 锤哥营地",
-          "托特纳姆热刺盯上了新路子 直接联系了前锋的经纪人打听情况 V先生",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
