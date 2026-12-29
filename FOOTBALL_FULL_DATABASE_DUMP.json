@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2026-12-29 01:19:50",
+    "scraped_at": "2026-12-29 14:07:06",
     "auth_used": "none",
     "external_sources": [
       {
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2026-12-29 01:19:50",
+      "updatedAt": "2026-12-29 14:07:06",
       "groups": [
         {
           "group": "A組",
@@ -3593,9 +3593,6 @@
         "ok": true,
         "matches": [],
         "headlines": [
-          "阿韦利诺盯上了圣格拉多！正和威尼斯谈着呢！艾耶洛受访亲口实锤 大伟侃球",
-          "那不勒斯盯上弗蘭科·馬斯圖安圖諾 佛罗伦萨没准要放他走 进神聊球",
-          "️ 卡拉布罗喊：我带的莱切铁定保级！ 来之前我翻来覆去琢磨透了 原因在这儿摆着！ 安胖懂个球",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
