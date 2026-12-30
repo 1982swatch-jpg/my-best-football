@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2026-12-30 13:18:03",
+    "scraped_at": "2026-12-30 23:54:44",
     "auth_used": "none",
     "external_sources": [
       {
@@ -19,8 +19,8 @@
       {
         "name": "7M AI模型预测",
         "url": "https://tv.7m.com.cn/big/",
-        "ok": true,
-        "error": ""
+        "ok": false,
+        "error": "HTTPSConnectionPool(host='tv.7m.com.cn', port=443): Max retries exceeded with url: /big/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tv.7m.com.cn', port=443) at 0x7fd5c30"
       },
       {
         "name": "天天盈球",
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2026-12-30 13:18:03",
+      "updatedAt": "2026-12-30 23:54:44",
       "groups": [
         {
           "group": "A組",
@@ -3581,10 +3581,10 @@
         "name": "7M AI模型预测",
         "url": "https://tv.7m.com.cn/big/",
         "kind": "ai_prediction",
-        "ok": true,
+        "ok": false,
         "matches": [],
         "headlines": [],
-        "error": ""
+        "error": "HTTPSConnectionPool(host='tv.7m.com.cn', port=443): Max retries exceeded with url: /big/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='tv.7m.com.cn', port=443) at 0x7fd5c30"
       },
       {
         "name": "天天盈球",
@@ -3593,9 +3593,9 @@
         "ok": true,
         "matches": [],
         "headlines": [
-          "考文垂俱乐部放话 盯紧一位外籍后卫 安胖懂个球",
-          "佛罗伦萨遭双重打击！ 马斯图亚诺铁定要走 基耶萨也留不住了 鬼手爱球",
-          "恩佐拉要去意乙？卡利亚里内讧炸出大瓜！莱切也来搅局抢人 东神看球",
+          "先租后买？据说沙尔克04盯上了瓦茨拉夫·切尔尼 波总聊波",
+          "虽力挺波尔津 前队长发话：HSV可得悠着点 东神看球",
+          "切尔西、阿森纳、利物浦、热刺，四家英超豪门全盯上了。 目标人物是科隆球星萨伊德·埃尔·马拉。 转会预估身价直接开到7000万欧元。 安胖懂个球",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
