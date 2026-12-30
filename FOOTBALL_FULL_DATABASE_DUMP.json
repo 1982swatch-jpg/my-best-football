@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2026-12-30 03:57:06",
+    "scraped_at": "2026-12-30 13:18:03",
     "auth_used": "none",
     "external_sources": [
       {
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2026-12-30 03:57:06",
+      "updatedAt": "2026-12-30 13:18:03",
       "groups": [
         {
           "group": "A組",
@@ -3593,6 +3593,9 @@
         "ok": true,
         "matches": [],
         "headlines": [
+          "考文垂俱乐部放话 盯紧一位外籍后卫 安胖懂个球",
+          "佛罗伦萨遭双重打击！ 马斯图亚诺铁定要走 基耶萨也留不住了 鬼手爱球",
+          "恩佐拉要去意乙？卡利亚里内讧炸出大瓜！莱切也来搅局抢人 东神看球",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
