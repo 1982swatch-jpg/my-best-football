@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2026-12-29 22:54:38",
+    "scraped_at": "2026-12-30 03:57:06",
     "auth_used": "none",
     "external_sources": [
       {
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2026-12-29 22:54:38",
+      "updatedAt": "2026-12-30 03:57:06",
       "groups": [
         {
           "group": "A組",
@@ -3593,9 +3593,6 @@
         "ok": true,
         "matches": [],
         "headlines": [
-          "科尔维尔、拉维亚、若昂·佩德罗首发出战！ 切尔西对阵伊普斯维奇镇预测首发：4-2-3-1 阵型 安胖懂个球",
-          "曼联冬窗抢人，突遭一闷棍！ 李哥看台",
-          "咱们来唠唠——莱夫·戴维斯，跟奥利弗·格拉斯纳手底下现有的这帮左边翼卫，到底谁更有斤两？ 大伟侃球",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
