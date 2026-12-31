@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2026-12-31 13:35:59",
+    "scraped_at": "2026-12-31 22:54:28",
     "auth_used": "none",
     "external_sources": [
       {
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2026-12-31 13:35:59",
+      "updatedAt": "2026-12-31 22:54:28",
       "groups": [
         {
           "group": "A組",
@@ -3593,9 +3593,9 @@
         "ok": true,
         "matches": [],
         "headlines": [
-          "据最新报道 阿多兰特要回意乙了？ 这家俱乐部正憋大招，盘算搞波大惊喜！ 李哥看台",
-          "佛罗伦萨球迷，堪称模范！ 先搞抗议表态度，转头就把弗兰基球场挤得满满当当。 lige001",
-          "米海拉要回意大利啦？ 桑普多利亚和热那亚抢人大戏 最新进展来咯！ 安胖懂个球",
+          "怀特、孔萨、祖比门迪首发！ 阿森纳对阵伊普斯维奇镇 预估首发4-2-3-1阵容出炉 安胖懂个球",
+          "阿韦洛亚在富勒姆眼看就要卷铺盖走人：卡尼萨雷斯公开呛声，说他压根没够火候 锤哥营地",
+          "克尔凯兹、穆尼奥斯、恩古莫哈首发出场 对阵考文垂城，利物浦预计排出4-2-3-1阵型 大伟侃球",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
