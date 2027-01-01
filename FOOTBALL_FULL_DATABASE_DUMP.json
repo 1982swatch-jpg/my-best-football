@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "site-local-worldcup-model",
-    "scraped_at": "2027-01-01 04:22:34",
+    "scraped_at": "2027-01-01 14:04:10",
     "auth_used": "none",
     "external_sources": [
       {
@@ -1737,7 +1737,7 @@
     "groupStandings": {
       "source": "ttyingqiu-standings-cache",
       "sourceUrl": "https://www.ttyingqiu.com/live/zq/league/1999/tab/jf?season=2026",
-      "updatedAt": "2027-01-01 04:22:34",
+      "updatedAt": "2027-01-01 14:04:10",
       "groups": [
         {
           "group": "A組",
@@ -3593,9 +3593,9 @@
         "ok": true,
         "matches": [],
         "headlines": [
-          "美国男足转会速报：2027冬窗每一条传得有鼻子有眼的动向 大伟侃球",
-          "英超战局前瞻：曼城掉队进一步，曼联连胜脚步踩刹车 东神看球",
-          "美国男足头牌克里斯·理查兹捅了个赔本大篓子，直接把2026年的收尾搞成了一地鸡毛 鬼手爱球",
+          "官方官宣！ 卡拉雷塞补人啦！ 帕纳达从威尼斯转会加盟！ 公告如下！ 曾哥谈球",
+          "佛罗伦萨引援最新动态 盯上热那亚 锁定全新后卫人选 波总聊波",
+          "卡利亚里对阵热那亚 进球满天飞，逆转不停歇 从节礼日的旧账算起 还那场疯疯癫癫的3比3 锤哥营地",
           "赛事 赛事数据 资料库 英超 西甲 德甲 意甲 法甲 欧冠 欧联 NBA 足球积分榜 篮球积分榜"
         ],
         "error": ""
